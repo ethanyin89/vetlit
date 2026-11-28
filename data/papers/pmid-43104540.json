@@ -1,0 +1,37 @@
+{
+  "id": "pmid-43104540",
+  "pmid": "43104540",
+  "title": "Evaluation of a nutraceutical supplement in the clinical management of gastrointestinal signs in dogs: a randomized, double-blind, controlled study",
+  "first_author": "Perondi F",
+  "year": "2026",
+  "date": "2026-11-27",
+  "pub_date": "2026-11-27",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed PubDate",
+  "journal": "Acta Vet Scand",
+  "doi": "10.1186/s13028-026-00894-1",
+  "pmcid": "",
+  "species": "犬",
+  "specialty": "未分类",
+  "topics": [
+    "_general",
+    "nutrition",
+    "obesity"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "未核",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article",
+    "Randomized Controlled Trial"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-11-28"
+}
