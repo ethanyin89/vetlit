@@ -1,0 +1,35 @@
+{
+  "id": "pmid-43106389",
+  "pmid": "43106389",
+  "title": "Metabolomics identifies fecal N1-methyl-2-pyridone-5-carboxamide (2PY) as a biomarker for feline chronic kidney disease",
+  "first_author": "Schmidt T",
+  "year": "2026",
+  "date": "2026-11-28",
+  "pub_date": "2026-11-28",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed PubDate",
+  "journal": "Metabolomics",
+  "doi": "10.1007/s11306-026-02564-9",
+  "pmcid": "",
+  "species": "猫",
+  "specialty": "未分类",
+  "topics": [
+    "ckd",
+    "nephrology"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "未核",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-11-29"
+}
