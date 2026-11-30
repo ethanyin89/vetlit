@@ -1,0 +1,36 @@
+{
+  "id": "pmid-43107850",
+  "pmid": "43107850",
+  "title": "Nonclinical and Clinical Pharmacokinetics and Safety of IVL3004, a Long-Acting Injectable Naltrexone Formulation, in Healthy Participants",
+  "first_author": "Youm S",
+  "year": "2026",
+  "date": "2026-12-01",
+  "pub_date": "2026-12-01",
+  "pub_date_precision": "month",
+  "pub_date_source": "PubMed PubDate",
+  "journal": "Clin Pharmacol Drug Dev",
+  "doi": "10.1002/cpdd.70116",
+  "pmcid": "",
+  "species": "未核",
+  "specialty": "未分类",
+  "topics": [
+    "_general"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "未核",
+  "doc_type": "待定",
+  "publication_types": [
+    "Clinical Trial, Phase I",
+    "Journal Article",
+    "Randomized Controlled Trial"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-11-30"
+}
