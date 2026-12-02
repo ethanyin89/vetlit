@@ -1,0 +1,35 @@
+{
+  "id": "pmid-43114474",
+  "pmid": "43114474",
+  "title": "A protocol for early warning and response to zoonotic leishmaniasis: feasibility and acceptability among dog caregivers in Portugal",
+  "first_author": "Maia C",
+  "year": "2026",
+  "date": "2026-09-09",
+  "pub_date": "2026-09-09",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed PubDate",
+  "journal": "BMC Vet Res",
+  "doi": "10.1186/s12917-026-05901-1",
+  "pmcid": "PMC13822187",
+  "species": "犬",
+  "specialty": "未分类",
+  "topics": [
+    "_general",
+    "dermatology"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "是",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-02"
+}

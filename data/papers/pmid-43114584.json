@@ -1,0 +1,36 @@
+{
+  "id": "pmid-43114584",
+  "pmid": "43114584",
+  "title": "Descriptive analysis of citizen science tick surveillance in Sweden",
+  "first_author": "Abiri N",
+  "year": "2026",
+  "date": "2026-11-30",
+  "pub_date": "2026-11-30",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed PubDate",
+  "journal": "Acta Vet Scand",
+  "doi": "10.1186/s13028-026-00900-6",
+  "pmcid": "PMC13821835",
+  "species": "未核",
+  "specialty": "未分类",
+  "topics": [
+    "infectious",
+    "neurology",
+    "saim"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "是",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-02"
+}
