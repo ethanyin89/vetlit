@@ -1,0 +1,37 @@
+{
+  "id": "pmid-43127487",
+  "pmid": "43127487",
+  "title": "Comparison of three immunoassays for measurement of feline insulin concentrations and investigation of the stability of feline insulin in EDTA plasma",
+  "first_author": "Stahl AE",
+  "year": "2026",
+  "date": "2026-12-02",
+  "pub_date": "2026-12-02",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed PubDate",
+  "journal": "BMC Vet Res",
+  "doi": "10.1186/s12917-026-06069-4",
+  "pmcid": "",
+  "species": "猫",
+  "specialty": "未分类",
+  "topics": [
+    "diabetes",
+    "endocrinology",
+    "saim"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "未核",
+  "doc_type": "待定",
+  "publication_types": [
+    "Comparative Study",
+    "Journal Article"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-03"
+}

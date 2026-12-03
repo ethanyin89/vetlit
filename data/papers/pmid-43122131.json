@@ -1,0 +1,36 @@
+{
+  "id": "pmid-43122131",
+  "pmid": "43122131",
+  "title": "Can axillary temperature (AT) reliably predict rectal temperature (RT) in dogs?",
+  "first_author": "Waugh K",
+  "year": "2026",
+  "date": "2026-12-01",
+  "pub_date": "2026-12-01",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed ArticleDate/EpubDate",
+  "journal": "Vet Evid",
+  "doi": "10.18849/ve.v11i4.740",
+  "pmcid": "PMC13821735",
+  "species": "犬",
+  "specialty": "未分类",
+  "topics": [
+    "nutrition",
+    "obesity"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "是",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article",
+    "Review"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-03"
+}

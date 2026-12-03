@@ -1,0 +1,35 @@
+{
+  "id": "pmid-43122403",
+  "pmid": "43122403",
+  "title": "Cancer-Associated Thrombosis: Insights From the API-CAT Trial",
+  "first_author": "Dey R",
+  "year": "2026",
+  "date": "2026-12-02",
+  "pub_date": "2026-12-02",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed PubDate",
+  "journal": "Angiology",
+  "doi": "10.1177/00033197261511368",
+  "pmcid": "",
+  "species": "猫",
+  "specialty": "未分类",
+  "topics": [
+    "oncology"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "未核",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article",
+    "Review"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-03"
+}

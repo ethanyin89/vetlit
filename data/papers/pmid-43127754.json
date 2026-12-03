@@ -1,0 +1,35 @@
+{
+  "id": "pmid-43127754",
+  "pmid": "43127754",
+  "title": "Analytical performance of the Catalyst cortisol test for the point-of-care quantification of cortisol in canine blood",
+  "first_author": "Balaban A",
+  "year": "2026",
+  "date": "2026-12-02",
+  "pub_date": "2026-12-02",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed PubDate",
+  "journal": "J Vet Diagn Invest",
+  "doi": "10.1177/10406387261506213",
+  "pmcid": "",
+  "species": "犬",
+  "specialty": "未分类",
+  "topics": [
+    "endocrinology",
+    "hyperadrenocorticism"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "未核",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-03"
+}
