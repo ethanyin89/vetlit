@@ -1,0 +1,38 @@
+{
+  "id": "pmid-43130369",
+  "pmid": "43130369",
+  "title": "Association of baseline neutrophil-to-lymphocyte ratio with survival in dogs with azotemic chronic kidney disease",
+  "first_author": "Lee JY",
+  "year": "2026",
+  "date": "2026-11-02",
+  "pub_date": "2026-11-02",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed PubDate",
+  "journal": "J Vet Intern Med",
+  "doi": "10.1093/jvimsj/aalag297",
+  "pmcid": "PMC13831883",
+  "species": "犬",
+  "specialty": "未分类",
+  "topics": [
+    "cardiology",
+    "ckd",
+    "hypertension",
+    "nephrology",
+    "saim"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "是",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-04"
+}

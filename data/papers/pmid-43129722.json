@@ -1,0 +1,36 @@
+{
+  "id": "pmid-43129722",
+  "pmid": "43129722",
+  "title": "Canine cognitive dysfunction: an updated review of mechanisms, biomarkers, and clinical management",
+  "first_author": "Yuxiang Y",
+  "year": "2026",
+  "date": "2026-11-18",
+  "pub_date": "2026-11-18",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed ArticleDate/EpubDate",
+  "journal": "Front Vet Sci",
+  "doi": "10.3389/fvets.2026.1948204",
+  "pmcid": "PMC13826111",
+  "species": "犬",
+  "specialty": "未分类",
+  "topics": [
+    "behavior",
+    "cognition"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "是",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article",
+    "Review"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-04"
+}

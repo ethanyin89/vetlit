@@ -1,0 +1,37 @@
+{
+  "id": "pmid-43128563",
+  "pmid": "43128563",
+  "title": "Clinical differentiation of histopathological subtypes of non-infectious meningoencephalitis in dogs",
+  "first_author": "Nessler JN",
+  "year": "2026",
+  "date": "2026-11-18",
+  "pub_date": "2026-11-18",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed ArticleDate/EpubDate",
+  "journal": "Front Vet Sci",
+  "doi": "10.3389/fvets.2026.1964970",
+  "pmcid": "PMC13823561",
+  "species": "犬",
+  "specialty": "未分类",
+  "topics": [
+    "_general",
+    "infectious",
+    "neurology",
+    "saim"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "是",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-04"
+}
