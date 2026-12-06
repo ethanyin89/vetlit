@@ -1,0 +1,34 @@
+{
+  "id": "pmid-43142830",
+  "pmid": "43142830",
+  "title": "The modification of a Bayesian spatial regression model to account for hierarchical data structure with an illustrative example using veterinary insurance claims",
+  "first_author": "Yang DA",
+  "year": "2026",
+  "date": "2026-12-01",
+  "pub_date": "2026-12-01",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed PubDate",
+  "journal": "Prev Vet Med",
+  "doi": "10.1016/j.prevetmed.2026.107089",
+  "pmcid": "",
+  "species": "未核",
+  "specialty": "未分类",
+  "topics": [
+    "epidemiology"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "未核",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-06"
+}
