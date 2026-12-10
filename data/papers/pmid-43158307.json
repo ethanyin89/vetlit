@@ -1,0 +1,37 @@
+{
+  "id": "pmid-43158307",
+  "pmid": "43158307",
+  "title": "Development, Calibration, and Clinical Validation of a Deployable PROMIS-Based Adaptive Assessment Tool (PROMIS-CAT) for Real-Time Patient-Reported Outcomes in Spine Care",
+  "first_author": "Truumees E",
+  "year": "2027",
+  "date": "2027-01-01",
+  "pub_date": "2027-01-01",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed PubDate",
+  "journal": "Spine (Phila Pa 1976)",
+  "doi": "10.1097/brs.0000000000005676",
+  "pmcid": "",
+  "species": "未核",
+  "specialty": "未分类",
+  "topics": [
+    "behavior",
+    "cognition",
+    "cognitive_dysfunction"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "未核",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article",
+    "Validation Study"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-10"
+}
