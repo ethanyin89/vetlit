@@ -1,0 +1,38 @@
+{
+  "id": "pmid-43163865",
+  "pmid": "43163865",
+  "title": "Predictive value of pyuria and bacteriuria for feline bacterial cystitis and emerging challenge of multidrug-resistant bacteria in Thailand",
+  "first_author": "Chuenhiran P",
+  "year": "2026",
+  "date": "2026-11-26",
+  "pub_date": "2026-11-26",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed ArticleDate/EpubDate",
+  "journal": "Vet Anim Sci",
+  "doi": "10.1016/j.vas.2026.100967",
+  "pmcid": "PMC13850320",
+  "species": "猫",
+  "specialty": "未分类",
+  "topics": [
+    "_general",
+    "epidemiology",
+    "infectious",
+    "nephrology",
+    "saim"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "是",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-11"
+}
