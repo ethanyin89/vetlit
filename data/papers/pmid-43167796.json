@@ -1,0 +1,36 @@
+{
+  "id": "pmid-43167796",
+  "pmid": "43167796",
+  "title": "Development of a serological assay based on a recombinant protein containing polyantigenic epitope peptides derived from Toxoplasma gondii",
+  "first_author": "Sun L",
+  "year": "2026",
+  "date": "2026-09-22",
+  "pub_date": "2026-09-22",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed PubDate",
+  "journal": "Parasit Vectors",
+  "doi": "10.1186/s13071-026-07686-6",
+  "pmcid": "",
+  "species": "未核",
+  "specialty": "未分类",
+  "topics": [
+    "_general",
+    "infectious",
+    "saim"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "未核",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-12"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "pmid-43168340",
+  "pmid": "43168340",
+  "title": "Gene-Behaviour Associations in Dogs and Wolves: A Systematic Review and Replicability Assessment",
+  "first_author": "San-Juan-Nó A",
+  "year": "2026",
+  "date": "2026-12-01",
+  "pub_date": "2026-12-01",
+  "pub_date_precision": "month",
+  "pub_date_source": "PubMed PubDate",
+  "journal": "Genes Brain Behav",
+  "doi": "10.1111/gbb.70087",
+  "pmcid": "",
+  "species": "犬",
+  "specialty": "未分类",
+  "topics": [
+    "_general",
+    "behavior",
+    "cognition"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "未核",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article",
+    "Review"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-12"
+}

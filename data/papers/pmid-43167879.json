@@ -1,0 +1,41 @@
+{
+  "id": "pmid-43167879",
+  "pmid": "43167879",
+  "title": "The European distribution of Echinococcus multilocularis in animals: a systematic review and meta-analysis updating the state of the art",
+  "first_author": "Cafiero SA",
+  "year": "2026",
+  "date": "2026-08-29",
+  "pub_date": "2026-08-29",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed PubDate",
+  "journal": "Parasit Vectors",
+  "doi": "10.1186/s13071-026-07635-3",
+  "pmcid": "PMC13854021",
+  "species": "未核",
+  "specialty": "未分类",
+  "topics": [
+    "_general",
+    "epidemiology",
+    "infectious",
+    "nutrition",
+    "saim"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "是",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Review",
+    "Systematic Review"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-12"
+}
