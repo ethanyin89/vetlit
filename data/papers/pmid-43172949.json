@@ -1,0 +1,37 @@
+{
+  "id": "pmid-43172949",
+  "pmid": "43172949",
+  "title": "Microscopic and Genetic Detection of Hepatozoon spp. in Leopard Cats (Prionailurus bengalensis) and Raccoon Dogs (Nyctereutes procyonoides koreensis) from the Republic of Korea",
+  "first_author": "Taili I",
+  "year": "2026",
+  "date": "2026-10-22",
+  "pub_date": "2026-10-22",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed PubDate",
+  "journal": "J Wildl Dis",
+  "doi": "10.7589/jwd-d-26-00038",
+  "pmcid": "",
+  "species": "猫/犬",
+  "specialty": "未分类",
+  "topics": [
+    "_general",
+    "epidemiology",
+    "infectious",
+    "saim"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "未核",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-13"
+}
