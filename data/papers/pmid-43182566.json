@@ -1,0 +1,34 @@
+{
+  "id": "pmid-43182566",
+  "pmid": "43182566",
+  "title": "Validation of an agonistic canine anti-CD3ε antibody for the production of metabolically fit T cells for adoptive therapy",
+  "first_author": "Anderson L",
+  "year": "2026",
+  "date": "2026-12-10",
+  "pub_date": "2026-12-10",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed PubDate",
+  "journal": "Mol Ther Adv",
+  "doi": "10.1016/j.omta.2026.201902",
+  "pmcid": "PMC13864044",
+  "species": "犬",
+  "specialty": "未分类",
+  "topics": [
+    "oncology"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "是",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-15"
+}
