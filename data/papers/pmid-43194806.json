@@ -1,0 +1,35 @@
+{
+  "id": "pmid-43194806",
+  "pmid": "43194806",
+  "title": "High-Field MRI Assessment for Differentiating Thoracolumbar Intervertebral Disc Extrusion and Protrusion in Dogs <20 kg: A Blinded Multi-Reader Retrospective Study",
+  "first_author": "Neo J",
+  "year": "2027",
+  "date": "2027-01-01",
+  "pub_date": "2027-01-01",
+  "pub_date_precision": "month",
+  "pub_date_source": "PubMed PubDate",
+  "journal": "Vet Radiol Ultrasound",
+  "doi": "10.1111/vru.70306",
+  "pmcid": "",
+  "species": "犬",
+  "specialty": "未分类",
+  "topics": [
+    "_general",
+    "neurology"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "未核",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-16"
+}
