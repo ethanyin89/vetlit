@@ -1,0 +1,36 @@
+{
+  "id": "pmid-43189667",
+  "pmid": "43189667",
+  "title": "Dogs show an attention bias towards a potentially threatening sound after a brief separation from their owners",
+  "first_author": "Verbeek E",
+  "year": "2026",
+  "date": "2026-11-13",
+  "pub_date": "2026-11-13",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed ArticleDate/EpubDate",
+  "journal": "Anim Welf",
+  "doi": "10.1017/awf.2026.10127",
+  "pmcid": "PMC13865460",
+  "species": "犬",
+  "specialty": "未分类",
+  "topics": [
+    "behavior",
+    "cognition",
+    "cognitive_dysfunction"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "是",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-16"
+}
