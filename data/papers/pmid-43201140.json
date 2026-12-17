@@ -1,0 +1,35 @@
+{
+  "id": "pmid-43201140",
+  "pmid": "43201140",
+  "title": "Effect of renin-angiotensin-aldosterone system inhibition on serum erythropoietin in dogs with proteinuric chronic kidney disease",
+  "first_author": "Huang JHC",
+  "year": "2026",
+  "date": "2026-12-02",
+  "pub_date": "2026-12-02",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed ArticleDate/EpubDate",
+  "journal": "Front Vet Sci",
+  "doi": "10.3389/fvets.2026.1996082",
+  "pmcid": "PMC13873810",
+  "species": "犬",
+  "specialty": "未分类",
+  "topics": [
+    "ckd",
+    "nephrology"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "是",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-17"
+}
