@@ -1,0 +1,36 @@
+{
+  "id": "pmid-43214719",
+  "pmid": "43214719",
+  "title": "Prospective cohort randomized field study: long-term evaluation of torsemide versus furosemide in dogs with chronic myxomatous mitral valve disease stage C. The TORMIC study",
+  "first_author": "Miralles-Plaza I",
+  "year": "2026",
+  "date": "2026-11-16",
+  "pub_date": "2026-11-16",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed ArticleDate/EpubDate",
+  "journal": "Vet Anim Sci",
+  "doi": "10.1016/j.vas.2026.100950",
+  "pmcid": "PMC13884625",
+  "species": "犬",
+  "specialty": "未分类",
+  "topics": [
+    "_general",
+    "cardiology",
+    "mmvd"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "是",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-20"
+}
