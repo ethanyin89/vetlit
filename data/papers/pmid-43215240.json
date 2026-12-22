@@ -1,0 +1,38 @@
+{
+  "id": "pmid-43215240",
+  "pmid": "43215240",
+  "title": "Ticks of the Genus Amblyomma and Associated Pathogens in Northern Brazil: A Systematic Review",
+  "first_author": "Queiroz GPS",
+  "year": "2026",
+  "date": "2026-12-01",
+  "pub_date": "2026-12-01",
+  "pub_date_precision": "month",
+  "pub_date_source": "PubMed PubDate",
+  "journal": "Ann N Y Acad Sci",
+  "doi": "10.1111/nyas.70479",
+  "pmcid": "PMC13887281",
+  "species": "未核",
+  "specialty": "未分类",
+  "topics": [
+    "_general",
+    "infectious",
+    "saim"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "是",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article",
+    "Review",
+    "Systematic Review"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-22"
+}
