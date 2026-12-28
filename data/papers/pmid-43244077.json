@@ -1,0 +1,35 @@
+{
+  "id": "pmid-43244077",
+  "pmid": "43244077",
+  "title": "Evaluation of circulating H3.1 nucleosomes in cats with intermediate‒large cell lymphoma using the Nu.Q Vet Feline ELISA prototype",
+  "first_author": "Canale A",
+  "year": "2026",
+  "date": "2026-12-27",
+  "pub_date": "2026-12-27",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed PubDate",
+  "journal": "Vet Rec",
+  "doi": "10.1002/vetr.71550",
+  "pmcid": "",
+  "species": "猫",
+  "specialty": "未分类",
+  "topics": [
+    "_general",
+    "oncology"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "未核",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-28"
+}
