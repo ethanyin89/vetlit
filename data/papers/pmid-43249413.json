@@ -1,0 +1,36 @@
+{
+  "id": "pmid-43249413",
+  "pmid": "43249413",
+  "title": "Comparative immunoinformatics identifies candidate cytotoxic T-lymphocyte and linear B-cell epitopes in the spike protein of an Indonesian feline coronavirus isolate and type I and II reference strains",
+  "first_author": "Poetri ON",
+  "year": "2026",
+  "date": "2026-12-31",
+  "pub_date": "2026-12-31",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed PubDate",
+  "journal": "Vet World",
+  "doi": "10.14202/vetworld.2026.5548-5564",
+  "pmcid": "PMC13915356",
+  "species": "猫",
+  "specialty": "未分类",
+  "topics": [
+    "fip",
+    "infectious",
+    "saim"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "是",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-29"
+}

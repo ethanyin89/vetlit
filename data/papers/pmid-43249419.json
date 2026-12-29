@@ -1,0 +1,36 @@
+{
+  "id": "pmid-43249419",
+  "pmid": "43249419",
+  "title": "Agreement of seven echocardiographic methods with thermodilution for cardiac output measurement across different hemodynamic conditions in anesthetized Beagle dogs",
+  "first_author": "Tiyapattanaputi G",
+  "year": "2026",
+  "date": "2026-12-31",
+  "pub_date": "2026-12-31",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed PubDate",
+  "journal": "Vet World",
+  "doi": "10.14202/vetworld.2026.5610-5630",
+  "pmcid": "PMC13915360",
+  "species": "犬",
+  "specialty": "未分类",
+  "topics": [
+    "cardiology",
+    "hypertension",
+    "nephrology"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "是",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-29"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "pmid-43248020",
+  "pmid": "43248020",
+  "title": "A game of cats and mice, or how bacteriophages mimic the host's epigenome",
+  "first_author": "Krivonos DV",
+  "year": "2026",
+  "date": "2026-12-11",
+  "pub_date": "2026-12-11",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed ArticleDate/EpubDate",
+  "journal": "Front Microbiol",
+  "doi": "10.3389/fmicb.2026.1993393",
+  "pmcid": "PMC13913062",
+  "species": "猫",
+  "specialty": "未分类",
+  "topics": [
+    "_general",
+    "infectious",
+    "saim"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "是",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-29"
+}

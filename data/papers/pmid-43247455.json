@@ -1,0 +1,39 @@
+{
+  "id": "pmid-43247455",
+  "pmid": "43247455",
+  "title": "Effects of a multi-ingredient wellness supplement on wellness, activity, and gastrointestinal outcomes in healthy dogs: a randomized, double-blind, placebo-controlled trial",
+  "first_author": "Peyton JL",
+  "year": "2026",
+  "date": "2026-12-11",
+  "pub_date": "2026-12-11",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed ArticleDate/EpubDate",
+  "journal": "Front Vet Sci",
+  "doi": "10.3389/fvets.2026.1976522",
+  "pmcid": "PMC13912465",
+  "species": "犬",
+  "specialty": "未分类",
+  "topics": [
+    "_general",
+    "behavior",
+    "cognitive_dysfunction",
+    "dermatology",
+    "nutrition"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "是",
+  "doc_type": "待定",
+  "publication_types": [
+    "Clinical Trial",
+    "Journal Article"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-29"
+}
