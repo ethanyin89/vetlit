@@ -1,0 +1,39 @@
+{
+  "id": "pmid-43261146",
+  "pmid": "43261146",
+  "title": "Efficacy and safety of crisdesalazine in aged dogs with canine cognitive dysfunction syndrome: a randomized, placebo-controlled multicenter trial",
+  "first_author": "Lee JH",
+  "year": "2026",
+  "date": "2026-12-16",
+  "pub_date": "2026-12-16",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed ArticleDate/EpubDate",
+  "journal": "Front Vet Sci",
+  "doi": "10.3389/fvets.2026.2006335",
+  "pmcid": "PMC13925699",
+  "species": "犬",
+  "specialty": "未分类",
+  "topics": [
+    "_general",
+    "behavior",
+    "cognition",
+    "cognitive_dysfunction",
+    "neurology"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "是",
+  "doc_type": "待定",
+  "publication_types": [
+    "Clinical Trial",
+    "Journal Article"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-31"
+}

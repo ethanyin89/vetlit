@@ -1,0 +1,36 @@
+{
+  "id": "pmid-43261175",
+  "pmid": "43261175",
+  "title": "Owner assessment of health, well-being, and physical activity in household cats fed fresh or mixed wet and dry diets: a 12-week randomized controlled trial",
+  "first_author": "Tate DE",
+  "year": "2026",
+  "date": "2026-12-16",
+  "pub_date": "2026-12-16",
+  "pub_date_precision": "day",
+  "pub_date_source": "PubMed ArticleDate/EpubDate",
+  "journal": "Front Vet Sci",
+  "doi": "10.3389/fvets.2026.2009580",
+  "pmcid": "PMC13925968",
+  "species": "猫",
+  "specialty": "未分类",
+  "topics": [
+    "_general",
+    "behavior",
+    "nutrition"
+  ],
+  "source": "PubMed (E-utilities)",
+  "oa": "是",
+  "doc_type": "待定",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "sample_size_analysed": "未核",
+  "multicenter": "未核",
+  "funding": "未核",
+  "verified": "partial",
+  "status": "待处理",
+  "provenance": [
+    "ingest"
+  ],
+  "ingested_at": "2026-12-31"
+}
